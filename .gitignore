@@ -1,0 +1,14 @@
+# Laravel
+MeteorClinic.API/MeteorClinicAPI/vendor/
+MeteorClinic.API/MeteorClinicAPI/.env
+MeteorClinic.API/MeteorClinicAPI/storage/logs/*
+MeteorClinic.API/MeteorClinicAPI/bootstrap/cache/*
+
+# Next.js
+MeteorClinic FrontEnd/meteorclinic/node_modules/
+MeteorClinic FrontEnd/meteorclinic/.next/
+MeteorClinic FrontEnd/meteorclinic/.env.local
+
+# General
+.DS_Store
+Thumbs.db
